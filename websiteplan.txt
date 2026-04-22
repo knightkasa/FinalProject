@@ -1,0 +1,64 @@
+1. planned pages
+title page will be named Home and the filename is index.html, the code editor page will be named Code Editor and the filename is editor.html, the html semantics elements page will be named Elements and the filename is semantics.html, the css page will be named 
+layout and the filename will be design.html, the accessibility page will be named accessibilty and the file name will be accessibility.html, the ethical issues will be named ethical issue and the filename will be named ethical.html, the validation for html and css will be
+named validation and the filename will be validation.html, lastly using artificial intelligence page will be named Artificial Intelligence and the filename will be called ai.html.
+
+2. content details for each page
+  title page: The title page will include information on the overall purpose and function of the webpage. It will also include a navigation for each page that the website will have, alongside a footer that will link to my github. 
+  code editor: The code editor page will include information on how to use the code editor. It will also incllude content of the very many code editors you can use and how exactly to download them. 
+  html: The htmls semantics elements page will include information on the different uses of html elements alongside the overall structure of html. It will also include information regarding the history of html.
+  css: The css layout and design page will be similar to the html page where it will explain how to use the different elements of css. The page will also display visual imagery of the different sort of displays you can have such as flexbox and grid.
+  accessibility: The accessibility page will include imforation to inform the reader on accessibility in web design and how websites should be styled and built with everyone in mind. Alongside examples of ways you can style a page with accessibilty in mind. 
+  ethical issues: The ethical issues page will provide information on all of the ethical issues in web development. It will also have information on how to properly use media found on the internet. 
+  validation: The validation page will provide information on how you can validate your code. I will also provide information on what issues you might find when validating your code and what they mean/how you can fix it. 
+  AI: the artificial intelligence page will provide ai usage in web design. The page will talk about the usage of it and how it can be harmful. 
+
+3. Planned media & assets
+videos: https://youtu.be/mL1IcxIUd5Y?si=47f6SLy9aHrCiU8M , https://youtu.be/vY2xUc4TVmY?si=-WquXYX_Zw1OQinA , https://youtu.be/Z4pCqK-V_Wo?si=FmsbQ-7Vj-GFN4jv , https://youtu.be/-ao_Kc_8rpE?si=4gv5WG4r1WvjgnYQ , https://youtu.be/HPMqyfOT-l8?si=OSbk6sMszn9jVBMq ,
+https://youtu.be/5tzE2Je3Y10?si=rhyIWchVBM5uxlqd , https://youtu.be/_NK8lYES6Hg?si=xJc7LeAqZt3lNkOV
+images: each page will include an image that relates to the page. Specifically for the css styling and the html semantics I will include examples/pictures of my own code. 
+icons: I will include icons in the navigation area for each page. 
+tables or lists: There will be lists included when explaining the elements of html and css. 
+Forms: There will be a form included on the homepage, it will allow the viewer to send any feedback or questions. 
+
+4. Navigation Plan
+Navigation menu labels: Home, editor, html, css, accessibility, ethical issues, validation, ai
+footer links: there will be a link to my github
+
+5. Accesibility Considerations
+what images will need alt text?
+  All of the images will include alt text.
+How will you structure your headings on each page?
+  My page will include the headers starting from h1 then h2 then h3. The header will be used for it's use not for decorative purposes. 
+Will you use color combinations that meet contrast guidelines?
+  yes
+
+6. File and Folder plan
+/final-project
+  index.html
+  /pages
+    editor.html
+    semantics.html
+    design.html
+    accessibility.html
+    ethical.html
+    validation.html
+    ai.html
+  /css
+    style.css
+  /img
+    icon1.png
+    icon2.png
+    icon3.png
+    icon4.png
+    icon5.png
+    icon6.png
+    icon7.png
+    icon8.png
+    the rest of the images will be listed here
+
+7. code validation
+  after I finish each page I will make sure to validate the pages html and make changes to it if it doesn't pass the validation. Then at the end of styling I will make sure to validate the css and check my colors to make sure they pass as well. After that before turning
+it in I will make sure to validate everything once more. 
+
+  
