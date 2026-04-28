@@ -1,0 +1,105 @@
+body {
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    margin:  0;
+    padding: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.headerArea{
+    background-color: #6290C3;
+    border-radius: 25px;
+    width: 100%;
+
+
+}
+
+.navigationArea{
+    background-color: #C2E7DA;
+    width: 100%;
+    border-radius: 25px;
+    padding: 10px 20px;
+    gap: 24px;
+
+}
+
+.navigationArea a {
+    color: #1A1B41;
+    font-weight: bold;
+}
+
+.navigationArea a:hover{
+    color:#6290C3
+}
+
+
+.imageArea img {
+    width: 700px;
+    height: 700px;
+    transition: transform 0.3s ease;
+}
+
+.imageArea img {
+    transform: scale(1.05);
+    padding: 15px;
+}
+
+.informationArea{
+    background-color: #C2E7DA;
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 15px;
+    color: #1A1B41;
+    line-height: 2;
+    font-size: large;
+
+}
+
+.linkArea{
+    background-color: #F1FFE7;
+    width: 100%;
+    padding: 20px 25px;
+
+
+}
+
+.linkArea a {
+    color: #1A1B41;
+
+}
+
+.linkArea a:hover {
+    color:#6290C3;
+    
+}
+
+.videoSection{
+    background-color: aliceblue;
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 25px;
+
+}
+
+.footerArea{
+    background-color: #6290C3;
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 25px;
+
+    
+
+}
+
+.footerArea a{
+    color: #1A1B41;
+}
+
+.footerArea a:hover {
+    color: white;
+}
